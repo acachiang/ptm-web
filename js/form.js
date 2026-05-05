@@ -4,11 +4,8 @@
 
 import { launchConfetti } from './animations.js';
 
-// Google Apps Script web app URL — receives POST and appends a row to the sheet
-const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbxp0LAjUannBHCBBc62vW6_6cLTIDgjmfw4jRB62Iw9cIj2zZTZkSOUX6G4vxzruljI/exec';
-
-// Legacy REST endpoint (not used while Sheets integration is active)
-const API_ENDPOINT = '/api/register'; // TODO: replace if a REST backend is added later
+// Google Apps Script web app URL — appends a row to the Google Sheet
+const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbwU4Viu3p4DjMLSnn24oi5PbnBwojp--MlOuSLJemYZNrrLlrZ55pTxAGHAIW3klf7e/exec';
 
 /** Field-level validation rules. Returns an error string or '' if valid. */
 const validators = {
@@ -74,7 +71,12 @@ function backupToLocalStorage(data) {
   try {
     const key   = 'ptm_registrations';
     const saved = JSON.parse(localStorage.getItem(key) || '[]');
-    saved.push({ ...data, timestamp: new Date().toISOString() });
+    saved.push({
+      nombre:   data.nombre,
+      email:    data.email,
+      telefono: data.telefono,
+      timestamp: new Date().toISOString(),
+    });
     localStorage.setItem(key, JSON.stringify(saved));
   } catch {
     // localStorage may be unavailable in private-browsing — fail silently
@@ -83,28 +85,21 @@ function backupToLocalStorage(data) {
 
 /**
  * POST registration data to Google Sheets via Apps Script web app.
- *
- * Uses mode:'no-cors' because Google Apps Script doesn't consistently
- * return CORS headers. The response will be opaque (unreadable), so we
- * rely on the localStorage backup to confirm data was captured locally.
- * The Apps Script doPost(e) reads e.parameter.* to append a sheet row.
+ * Sends JSON with keys nombre / email / telefono as the sheet expects.
+ * Uses mode:'no-cors' — Apps Script returns an opaque response so we
+ * cannot read it; localStorage backup ensures no data is lost.
  */
 async function postToSheets(data) {
-  const params = new URLSearchParams({
-    name:      data.name,
-    email:     data.email,
-    phone:     data.phone,
-    timestamp: data.timestamp,
-    event:     data.event,
-  });
-
   await fetch(SHEETS_URL, {
     method:  'POST',
-    mode:    'no-cors', // required — Apps Script returns opaque response
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body:    params.toString(),
+    mode:    'no-cors',
+    headers: { 'Content-Type': 'application/json' },
+    body:    JSON.stringify({
+      nombre:   data.nombre,
+      email:    data.email,
+      telefono: data.telefono,
+    }),
   });
-  // With no-cors the response is opaque; assume success and rely on localStorage
 }
 
 /** Show the success state and hide the form. */
@@ -203,9 +198,9 @@ export function initForm() {
     }
 
     const data = {
-      name:          document.getElementById('f-name').value.trim(),
+      nombre:        document.getElementById('f-name').value.trim(),
       email:         document.getElementById('f-email').value.trim().toLowerCase(),
-      phone:         document.getElementById('f-phone').value.trim(),
+      telefono:      document.getElementById('f-phone').value.trim(),
       age_confirmed: document.getElementById('f-age').checked,
       event:         'Festival Por Tu Mexicali',
       event_date:    '2025-05-09',
