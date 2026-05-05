@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Festival Por Tu Mexicali — 9 de Mayo, 6PM–1AM en el Museo Sol de Niño. Entrada gratuita. Artistas: La Santos, Saint & Leo, Dave, Qubix. Organizado por COPARMEX Empresarios Jóvenes.">
+  <meta property="og:title" content="Festival Por Tu Mexicali | 9 de Mayo">
+  <meta property="og:description" content="El festival que une cultura y empresariado en Mexicali. Entrada gratuita. Cupo limitado.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0704">
+  <title>Festival Por Tu Mexicali — 9 de Mayo</title>
+
+  <!-- Google Fonts: display + heading + body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (load order matters) -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ================================================================
+       SITE HEADER / NAV
+       ================================================================ -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Festival Por Tu Mexicali — Ir al inicio">
+        <span class="nav-logo__abbr">PTM</span>
+        <span class="nav-logo__name">Festival Por Tu Mexicali</span>
+      </a>
+
+      <button class="hamburger" id="hamburger"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="primary-nav">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-links" role="list">
+          <li><a href="#sobre"    class="nav-link" data-section="sobre">Sobre</a></li>
+          <li><a href="#artistas" class="nav-link" data-section="artistas">Artistas</a></li>
+          <li><a href="#pilares"  class="nav-link" data-section="pilares">Pilares</a></li>
+          <li><a href="#venue"    class="nav-link" data-section="venue">Lugar</a></li>
+          <li><a href="#registro" class="nav-link nav-link--cta" data-section="registro">Regístrate Gratis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ================================================================
+         SECCIÓN 1 — HERO
+         ================================================================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <!-- Grain / worn-paper texture -->
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <!-- Desert background shapes -->
+      <div class="hero__bg-radial" aria-hidden="true"></div>
+
+      <!-- Floating cactus — left -->
+      <svg class="hero__cactus hero__cactus--left" viewBox="0 0 100 280"
+        fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="41" y="0"   width="18" height="240" rx="9" fill="currentColor"/>
+        <rect x="5"  y="60"  width="54" height="18"  rx="9" fill="currentColor"/>
+        <rect x="5"  y="30"  width="18" height="50"  rx="9" fill="currentColor"/>
+        <rect x="77" y="80"  width="18" height="40"  rx="9" fill="currentColor"/>
+        <rect x="41" y="240" width="18" height="30"  rx="1" fill="currentColor"/>
+      </svg>
+
+      <!-- Floating cactus — right -->
+      <svg class="hero__cactus hero__cactus--right" viewBox="0 0 70 200"
+        fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="28" y="0"   width="14" height="170" rx="7" fill="currentColor"/>
+        <rect x="2"  y="45"  width="40" height="14"  rx="7" fill="currentColor"/>
+        <rect x="2"  y="20"  width="14" height="40"  rx="7" fill="currentColor"/>
+        <rect x="54" y="60"  width="14" height="30"  rx="7" fill="currentColor"/>
+      </svg>
+
+      <!-- Hero content -->
+      <div class="hero__content container">
+        <div class="hero__badge animate-fade-up" style="--delay:0ms">
+          <span class="badge badge--live">
+            <span class="badge__dot" aria-hidden="true"></span>
+            Evento Gratuito &mdash; Cupo Limitado
+          </span>
+        </div>
+
+        <p class="hero__organizer animate-fade-up" style="--delay:120ms">
+          COPARMEX &middot; Comisión de Empresarios Jóvenes Mexicali
+        </p>
+
+        <h1 class="hero__title animate-fade-up" id="hero-title" style="--delay:240ms">
+          <span class="hero__title-line">Festival</span>
+          <span class="hero__title-line hero__title-line--accent">Por Tu</span>
+          <span class="hero__title-line">Mexicali</span>
+        </h1>
+
+        <div class="hero__meta animate-fade-up" style="--delay:400ms">
+          <span class="hero__meta-item">
+            <!-- Calendar icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            9 de Mayo
+          </span>
+          <span class="hero__meta-sep" aria-hidden="true">&middot;</span>
+          <span class="hero__meta-item">
+            <!-- Clock icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+            6PM &ndash; 1AM
+          </span>
+          <span class="hero__meta-sep" aria-hidden="true">&middot;</span>
+          <span class="hero__meta-item">
+            <!-- Pin icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            Museo Sol de Niño, Mexicali
+          </span>
+        </div>
+
+        <div class="hero__actions animate-fade-up" style="--delay:560ms">
+          <a href="#registro" class="btn btn--primary btn--lg">
+            Regístrate Gratis
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+          <a href="#artistas" class="btn btn--ghost btn--lg">Ver Artistas</a>
+        </div>
+
+        <!-- Urgency message -->
+        <p class="hero__urgency animate-fade-up" style="--delay:720ms">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M13 14h-2V9h2m0 9h-2v-2h2M1 21h22L12 2 1 21z"/>
+          </svg>
+          Solo quedan lugares disponibles limitados
+        </p>
+      </div>
+
+      <!-- Poster image — visible en desktop a la derecha -->
+      <img
+        src="ptm.jpeg"
+        alt="Poster oficial del Festival Por Tu Mexicali"
+        class="hero__poster animate-fade-up"
+        style="--delay:350ms"
+        loading="eager"
+      >
+
+      <!-- Desert silhouette divider at bottom of hero -->
+      <div class="hero__divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <!-- Mountain range -->
+          <path d="M0,160 L0,110 L90,55 L190,100 L300,35 L420,90 L530,20 L640,75 L760,15 L870,65 L990,25 L1100,70 L1210,30 L1330,80 L1440,40 L1440,160 Z" fill="var(--clr-bg)"/>
+          <!-- Cactus left -->
+          <g transform="translate(155,42)" fill="var(--clr-bg)">
+            <rect x="9" y="0" width="12" height="80" rx="6"/>
+            <rect x="0" y="18" width="30" height="12" rx="6"/>
+            <rect x="0" y="8"  width="12" height="24" rx="6"/>
+            <rect x="18" y="26" width="12" height="18" rx="6"/>
+          </g>
+          <!-- Cactus right -->
+          <g transform="translate(1260,48)" fill="var(--clr-bg)">
+            <rect x="7" y="0"  width="10" height="65" rx="5"/>
+            <rect x="0" y="14" width="24" height="10" rx="5"/>
+            <rect x="0" y="6"  width="10" height="20" rx="5"/>
+            <rect x="14" y="20" width="10" height="16" rx="5"/>
+          </g>
+          <!-- Shrubs -->
+          <ellipse cx="320"  cy="155" rx="35" ry="10" fill="var(--clr-bg)"/>
+          <ellipse cx="750"  cy="152" rx="28" ry="8"  fill="var(--clr-bg)"/>
+          <ellipse cx="1090" cy="154" rx="32" ry="9"  fill="var(--clr-bg)"/>
+        </svg>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator animate-fade-up" style="--delay:900ms" aria-hidden="true">
+        <span class="scroll-indicator__label">Desplázate</span>
+        <div class="scroll-indicator__mouse">
+          <div class="scroll-indicator__wheel"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         SECCIÓN 2 — SOBRE EL FESTIVAL
+         ================================================================ -->
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="container about__container">
+
+        <div class="about__text">
+          <div class="eyebrow reveal-up">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Sobre el Festival</span>
+            <span class="eyebrow__line" aria-hidden="true"></span>
+          </div>
+
+          <h2 class="about__title reveal-up" id="about-title">
+            Diversión<br>con propósito.
+          </h2>
+
+          <p class="about__lead reveal-up">
+            <strong>Por Tu Mexicali (PTM)</strong> es el primer festival de participación ciudadana
+            a nivel nacional impulsado por <strong>Jóvenes COPARMEX</strong>, creado para generar un espacio
+            de encuentro que fortalezca la unión y visibilidad de las organizaciones civiles de la ciudad.
+          </p>
+
+          <p class="about__body reveal-up">
+            El evento está diseñado como una experiencia integral que combina música, convivencia y
+            participación activa, reuniendo a jóvenes en un ambiente dinámico donde convergen el talento
+            local, la gastronomía y diversas causas sociales. A través de sets de DJs, espacios de
+            networking y módulos interactivos, las organizaciones tienen la oportunidad de compartir su
+            labor y conectar directamente con la comunidad.
+          </p>
+
+          <p class="about__body reveal-up">
+            PTM integra dinámicas como la <strong>Ruta del Ciudadano Ocupado</strong> y distintas
+            activaciones que incentivan la interacción, el descubrimiento y el involucramiento activo —
+            posicionándose como una plataforma que impulsa la participación desde lo cotidiano y promueve
+            una nueva forma de conectar con el entorno a través de acciones concretas.
+          </p>
+
+          <div class="about__stats reveal-up">
+            <div class="stat">
+              <span class="stat__num">4+</span>
+              <span class="stat__lbl">DJs &amp; artistas</span>
+            </div>
+            <div class="stat__sep" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__num">7</span>
+              <span class="stat__lbl">Horas de festival</span>
+            </div>
+            <div class="stat__sep" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__num">$0</span>
+              <span class="stat__lbl">Costo de entrada</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Poster del festival como decoración -->
+        <div class="about__deco reveal-up" style="--delay:200ms">
+          <img
+            src="ptm.jpeg"
+            alt="Poster oficial del Festival Por Tu Mexicali — 9 de Mayo"
+            class="about__poster"
+          >
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         SECCIÓN 3 — LINEUP / ARTISTAS
+         ================================================================ -->
+    <section class="lineup" id="artistas" aria-labelledby="lineup-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow reveal-up">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Artistas</span>
+            <span class="eyebrow__line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title reveal-up" id="lineup-title">El Lineup</h2>
+          <p class="section-sub reveal-up">Una noche. Cinco sets. Mexicali.</p>
+        </div>
+
+        <div class="lineup__grid">
+
+          <!-- Artist card: La Santos (FEATURED) -->
+          <article class="artist-card artist-card--featured reveal-up" style="--delay:0ms">
+            <span class="artist-card__badge">Best Seller</span>
+            <div class="artist-card__visual artist-card__visual--santos">
+              <span class="artist-card__initials">LS</span>
+              <div class="artist-card__glow"></div>
+            </div>
+            <div class="artist-card__info">
+              <span class="artist-card__slot">Acto Principal</span>
+              <h3 class="artist-card__name">La Santos</h3>
+              <p class="artist-card__genre">DJ Set</p>
+            </div>
+          </article>
+
+          <!-- Artist card: Saint & Leo -->
+          <article class="artist-card reveal-up" style="--delay:80ms">
+            <div class="artist-card__visual artist-card__visual--saint">
+              <span class="artist-card__initials">S&amp;L</span>
+              <div class="artist-card__glow"></div>
+            </div>
+            <div class="artist-card__info">
+              <span class="artist-card__slot">Escena Principal</span>
+              <h3 class="artist-card__name">Saint &amp; Leo</h3>
+              <p class="artist-card__genre">DJ Set</p>
+            </div>
+          </article>
+
+          <!-- Artist card: Dave -->
+          <article class="artist-card reveal-up" style="--delay:160ms">
+            <div class="artist-card__visual artist-card__visual--dave">
+              <span class="artist-card__initials">DV</span>
+              <div class="artist-card__glow"></div>
+            </div>
+            <div class="artist-card__info">
+              <span class="artist-card__slot">Set Estelar</span>
+              <h3 class="artist-card__name">Dave</h3>
+              <p class="artist-card__genre">DJ Set</p>
+            </div>
+          </article>
+
+          <!-- Artist card: Qubix -->
+          <article class="artist-card reveal-up" style="--delay:240ms">
+            <div class="artist-card__visual artist-card__visual--qubix">
+              <span class="artist-card__initials">QBX</span>
+              <div class="artist-card__glow"></div>
+            </div>
+            <div class="artist-card__info">
+              <span class="artist-card__slot">Set de Apertura</span>
+              <h3 class="artist-card__name">Qubix</h3>
+              <p class="artist-card__genre">DJ Set</p>
+            </div>
+          </article>
+
+          <!-- Conferencia Sorpresa -->
+          <article class="artist-card artist-card--mystery reveal-up" style="--delay:320ms">
+            <div class="artist-card__visual artist-card__visual--mystery">
+              <span class="artist-card__initials">?</span>
+              <div class="artist-card__glow"></div>
+            </div>
+            <div class="artist-card__info">
+              <span class="artist-card__slot">Invitado Especial</span>
+              <h3 class="artist-card__name">Conferencia Sorpresa</h3>
+              <p class="artist-card__genre">Próximamente&hellip;</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Cactus row divider between lineup and pillars -->
+      <div class="cactus-row" aria-hidden="true">
+        <svg viewBox="0 0 1440 130" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+          <rect x="0" y="108" width="1440" height="22" fill="var(--clr-bg)"/>
+          <!-- Cactus 1 -->
+          <g transform="translate(60,30)"  fill="var(--clr-bg)">
+            <rect x="11" y="0"  width="14" height="78" rx="7"/>
+            <rect x="0"  y="20" width="36" height="14" rx="7"/>
+            <rect x="0"  y="6"  width="14" height="30" rx="7"/>
+            <rect x="22" y="28" width="14" height="22" rx="7"/>
+          </g>
+          <!-- Cactus 2 (small) -->
+          <g transform="translate(240,60)" fill="var(--clr-bg)">
+            <rect x="5" y="0"  width="9"  height="48" rx="4.5"/>
+            <rect x="0" y="12" width="19" height="9"  rx="4.5"/>
+          </g>
+          <!-- Cactus 3 (med) -->
+          <g transform="translate(430,42)" fill="var(--clr-bg)">
+            <rect x="9"  y="0"  width="12" height="65" rx="6"/>
+            <rect x="0"  y="16" width="30" height="12" rx="6"/>
+            <rect x="0"  y="7"  width="12" height="24" rx="6"/>
+            <rect x="18" y="22" width="12" height="18" rx="6"/>
+          </g>
+          <!-- Cactus 4 (tall) -->
+          <g transform="translate(680,10)" fill="var(--clr-bg)">
+            <rect x="13" y="0"  width="16" height="98" rx="8"/>
+            <rect x="0"  y="24" width="42" height="16" rx="8"/>
+            <rect x="0"  y="10" width="16" height="38" rx="8"/>
+            <rect x="26" y="32" width="16" height="30" rx="8"/>
+          </g>
+          <!-- Cactus 5 (small) -->
+          <g transform="translate(900,62)" fill="var(--clr-bg)">
+            <rect x="4" y="0"  width="8"  height="46" rx="4"/>
+            <rect x="0" y="11" width="16" height="8"  rx="4"/>
+          </g>
+          <!-- Cactus 6 (med) -->
+          <g transform="translate(1090,45)" fill="var(--clr-bg)">
+            <rect x="8"  y="0"  width="12" height="62" rx="6"/>
+            <rect x="0"  y="15" width="28" height="12" rx="6"/>
+            <rect x="0"  y="6"  width="12" height="24" rx="6"/>
+            <rect x="16" y="21" width="12" height="18" rx="6"/>
+          </g>
+          <!-- Cactus 7 (tall right) -->
+          <g transform="translate(1330,22)" fill="var(--clr-bg)">
+            <rect x="11" y="0"  width="14" height="86" rx="7"/>
+            <rect x="0"  y="22" width="36" height="14" rx="7"/>
+            <rect x="0"  y="8"  width="14" height="32" rx="7"/>
+            <rect x="22" y="30" width="14" height="26" rx="7"/>
+          </g>
+          <!-- Ground mounds -->
+          <ellipse cx="180"  cy="110" rx="55" ry="12" fill="var(--clr-bg)"/>
+          <ellipse cx="540"  cy="112" rx="48" ry="10" fill="var(--clr-bg)"/>
+          <ellipse cx="900"  cy="111" rx="52" ry="11" fill="var(--clr-bg)"/>
+          <ellipse cx="1230" cy="110" rx="45" ry="10" fill="var(--clr-bg)"/>
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         SECCIÓN 4 — PILARES
+         ================================================================ -->
+    <section class="pillars" id="pilares" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow reveal-up">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Pilares del Festival</span>
+            <span class="eyebrow__line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title reveal-up" id="pillars-title">Lo que nos mueve</h2>
+          <p class="section-sub reveal-up">Cuatro ejes para construir una mejor Mexicali</p>
+        </div>
+
+        <div class="pillars__grid">
+
+          <!-- Pilar: Economía -->
+          <div class="pillar-card reveal-up" style="--delay:0ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.25"/>
+                <line x1="24" y1="9"  x2="24" y2="12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="24" y1="36" x2="24" y2="39" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M17 17 Q17 12 24 12 Q31 12 31 18 Q31 24 24 24 Q17 24 17 30 Q17 36 24 36 Q31 36 31 30"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Economía</h3>
+            <p class="pillar-card__desc">Fortalecemos el tejido empresarial local y generamos oportunidades de crecimiento para Mexicali.</p>
+          </div>
+
+          <!-- Pilar: Educación -->
+          <div class="pillar-card reveal-up" style="--delay:100ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.25"/>
+                <path d="M9 20 L24 12 L39 20 L24 28 Z"
+                  stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M39 20 L39 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M16 25 L16 34 Q16 39 24 39 Q32 39 32 34 L32 25"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Educación</h3>
+            <p class="pillar-card__desc">Impulsamos el conocimiento y la capacitación como motor de transformación para nuestra comunidad.</p>
+          </div>
+
+          <!-- Pilar: Salud -->
+          <div class="pillar-card reveal-up" style="--delay:200ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.25"/>
+                <path d="M24 37 C24 37 10 28 10 18 C10 13 14 10 18 10 C21 10 24 13 24 13 C24 13 27 10 30 10 C34 10 38 13 38 18 C38 28 24 37 24 37 Z"
+                  stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <line x1="24" y1="16" x2="24" y2="26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="19" y1="21" x2="29" y2="21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Salud</h3>
+            <p class="pillar-card__desc">Promovemos el bienestar integral de las familias mexicalenses con acciones concretas y sostenibles.</p>
+          </div>
+
+          <!-- Pilar: Medio Ambiente -->
+          <div class="pillar-card reveal-up" style="--delay:300ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.25"/>
+                <line x1="24" y1="38" x2="24" y2="26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M24 26 C24 26 13 23 11 14 C11 14 22 11 26 20"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M24 30 C24 30 35 27 37 18 C37 18 26 15 22 24"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Medio Ambiente</h3>
+            <p class="pillar-card__desc">Comprometidos con la sustentabilidad del desierto que llamamos hogar. Mexicali merece un futuro verde.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         SECCIÓN 5 — REGISTRO
+         ================================================================ -->
+    <section class="registration" id="registro" aria-labelledby="form-title">
+      <!-- Decorative background circles -->
+      <div class="registration__deco" aria-hidden="true">
+        <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="300" cy="300" r="280" stroke="var(--clr-orange)" stroke-width="1" fill="none" opacity="0.08"/>
+          <circle cx="300" cy="300" r="210" stroke="var(--clr-gold)"   stroke-width="1" fill="none" opacity="0.06"/>
+          <circle cx="300" cy="300" r="140" stroke="var(--clr-red)"    stroke-width="1" fill="none" opacity="0.04"/>
+        </svg>
+      </div>
+
+      <div class="container registration__container">
+
+        <!-- Left: info panel -->
+        <div class="registration__info reveal-up">
+          <div class="eyebrow">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Registro</span>
+            <span class="eyebrow__line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title" id="form-title">Reserva tu lugar</h2>
+          <p class="registration__desc">
+            La entrada es gratuita pero el cupo es limitado.
+            Regístrate ahora y asegura tu acceso al festival.
+          </p>
+
+          <ul class="perks" role="list">
+            <li class="perk">
+              <span class="perk__check" aria-hidden="true">✓</span>
+              <span>Entrada 100% gratuita</span>
+            </li>
+            <li class="perk">
+              <span class="perk__check" aria-hidden="true">✓</span>
+              <span>Acceso a todos los actos musicales</span>
+            </li>
+            <li class="perk">
+              <span class="perk__check" aria-hidden="true">✓</span>
+              <span>Experiencias en los 4 pilares del festival</span>
+            </li>
+            <li class="perk">
+              <span class="perk__check" aria-hidden="true">✓</span>
+              <span>Solo para mayores de edad</span>
+            </li>
+          </ul>
+
+          <div class="urgency-block">
+            <div class="urgency-bar" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+              <div class="urgency-bar__fill"></div>
+            </div>
+            <p class="urgency-bar__label">
+              <strong>68%</strong> del cupo disponible ya está reservado
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: form panel -->
+        <div class="registration__form-wrap reveal-up" style="--delay:150ms">
+
+          <!-- The actual form -->
+          <form class="reg-form" id="registration-form" novalidate
+            aria-label="Formulario de registro al Festival Por Tu Mexicali">
+
+            <div class="form-group">
+              <label for="f-name" class="form-label">
+                Nombre completo
+                <span class="req-star" aria-hidden="true">*</span>
+              </label>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <input type="text"  id="f-name"  name="name"
+                  class="form-input" placeholder="Tu nombre completo"
+                  autocomplete="name" required aria-required="true"
+                  aria-describedby="err-name">
+              </div>
+              <span class="field-error" id="err-name" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="f-email" class="form-label">
+                Correo electrónico
+                <span class="req-star" aria-hidden="true">*</span>
+              </label>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <input type="email" id="f-email" name="email"
+                  class="form-input" placeholder="correo@ejemplo.com"
+                  autocomplete="email" required aria-required="true"
+                  aria-describedby="err-email">
+              </div>
+              <span class="field-error" id="err-email" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="f-phone" class="form-label">
+                Teléfono
+                <span class="req-star" aria-hidden="true">*</span>
+              </label>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.9-.9a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/>
+                </svg>
+                <input type="tel"   id="f-phone" name="phone"
+                  class="form-input" placeholder="(686) 123-4567"
+                  autocomplete="tel" required aria-required="true"
+                  aria-describedby="err-phone" maxlength="16">
+              </div>
+              <span class="field-error" id="err-phone" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group form-group--check">
+              <label class="check-label" for="f-age">
+                <input type="checkbox" id="f-age" name="age_confirmed"
+                  class="check-input" required aria-required="true"
+                  aria-describedby="err-age">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="check-text">
+                  Confirmo que soy <strong>mayor de edad</strong> y acepto las
+                  <a href="#" class="form-link" tabindex="0">condiciones del evento</a>
+                </span>
+              </label>
+              <span class="field-error" id="err-age" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full btn--lg" id="submit-btn">
+              <span class="btn__label">Confirmar Registro Gratuito</span>
+              <span class="btn__spinner" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" opacity="0.25"/>
+                  <path d="M12 2 A10 10 0 0 1 22 12" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+
+            <p class="form-disclaimer">
+              Tu información es confidencial. No compartimos tus datos con terceros.
+              Al registrarte aceptas recibir comunicación relacionada con el festival.
+            </p>
+          </form>
+
+          <!-- SUCCESS STATE (hidden until form submits) -->
+          <div class="form-success" id="form-success" hidden aria-live="polite" role="status">
+            <div class="form-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="37" stroke="var(--clr-orange)" stroke-width="2"/>
+                <path d="M22 40 L34 52 L58 28"
+                  stroke="var(--clr-orange)" stroke-width="4"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="form-success__title">¡Registro Exitoso!</h3>
+            <p class="form-success__msg">
+              ¡Nos vemos el <strong>9 de mayo</strong>!
+              Revisa tu correo para más detalles del festival.
+            </p>
+            <div class="form-success__details">
+              <p>📍 Museo Sol de Niño, Mexicali</p>
+              <p>📅 9 de Mayo &middot; 6:00 PM – 1:00 AM</p>
+              <p>🎟️ Entrada Gratuita &mdash; Solo mayores de edad</p>
+              <p>📱 Recibirás tu código QR de acceso por correo electrónico</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         SECCIÓN 6 — VENUE / LUGAR
+         ================================================================ -->
+    <section class="venue" id="venue" aria-labelledby="venue-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow reveal-up">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Ubicación</span>
+            <span class="eyebrow__line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title reveal-up" id="venue-title">¿Dónde es?</h2>
+        </div>
+
+        <div class="venue__layout">
+
+          <!-- Info cards -->
+          <div class="venue__info reveal-up">
+
+            <div class="venue-card">
+              <svg class="venue-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <h3 class="venue-card__title">Museo Sol de Niño</h3>
+                <p class="venue-card__text">
+                  Av. Álvaro Obregón 1209<br>
+                  Centro Cívico, Mexicali, B.C.<br>
+                  C.P. 21000, México
+                </p>
+              </div>
+            </div>
+
+            <div class="venue-card">
+              <svg class="venue-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8"  y1="2" x2="8"  y2="6"/>
+                <line x1="3"  y1="10" x2="21" y2="10"/>
+              </svg>
+              <div>
+                <h3 class="venue-card__title">Fecha y Horario</h3>
+                <p class="venue-card__text">
+                  Viernes 9 de Mayo, 2025<br>
+                  Apertura de puertas: 6:00 PM<br>
+                  Cierre: 1:00 AM
+                </p>
+              </div>
+            </div>
+
+            <div class="venue-card">
+              <svg class="venue-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v4l3 3"/>
+              </svg>
+              <div>
+                <h3 class="venue-card__title">Política de Acceso</h3>
+                <p class="venue-card__text">
+                  Solo mayores de edad<br>
+                  Entrada gratuita con registro previo<br>
+                  Prohibido el ingreso de menores
+                </p>
+              </div>
+            </div>
+
+            <!-- QR / Boleto card -->
+            <div class="venue-card venue-card--qr">
+              <svg class="venue-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <path d="M14 14h3v3h-3z M17 17h3v3h-3z M14 20h3"/>
+              </svg>
+              <div>
+                <h3 class="venue-card__title">Tu boleto digital</h3>
+                <p class="venue-card__text">
+                  Al completar tu registro recibirás un
+                  <strong>código QR</strong> por correo electrónico.<br>
+                  Preséntalo en la entrada el día del evento.
+                  ¡Sin impresión necesaria!
+                </p>
+              </div>
+            </div>
+
+            <a href="https://maps.google.com/?q=Museo+Sol+del+Niño+Mexicali+BC"
+              target="_blank" rel="noopener noreferrer"
+              class="btn btn--outline venue__maps-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              Cómo llegar en Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Google Maps embed -->
+          <div class="venue__map reveal-up" style="--delay:200ms">
+            <div class="map-frame">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3360.62!2d-115.47416!3d32.63850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d7700b0e9e3d5b%3A0x4b2e3b2e5b5b5b5b!2sMuseo%20Sol%20del%20Ni%C3%B1o!5e0!3m2!1ses!2smx!4v1683000000000"
+                width="100%"
+                height="420"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de ubicación del Museo Sol de Niño en Mexicali"
+              ></iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <!-- Jagged desert top edge -->
+    <div class="footer__top-edge" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,0 L0,45 L100,22 L220,55 L370,12 L520,48 L670,18 L820,52 L970,20 L1120,56 L1280,22 L1440,58 L1440,0 Z"
+          fill="var(--clr-bg)"/>
+      </svg>
+    </div>
+
+    <div class="container footer__container">
+
+      <!-- Brand column -->
+      <div class="footer__brand">
+        <p class="footer__logo-text">Festival Por Tu Mexicali</p>
+        <p class="footer__tagline">
+          Una iniciativa de la<br>
+          <strong>Comisión de Empresarios Jóvenes<br>de COPARMEX Mexicali</strong>
+        </p>
+        <p class="footer__disclaimer">
+          Evento exclusivo para mayores de edad.<br>
+          Entrada gratuita con registro previo. Cupo limitado.
+        </p>
+      </div>
+
+      <!-- Navigation column -->
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <h4 class="footer__col-title">Navegación</h4>
+        <ul role="list">
+          <li><a href="#sobre"    class="footer__nav-link">Sobre el Festival</a></li>
+          <li><a href="#artistas" class="footer__nav-link">Artistas</a></li>
+          <li><a href="#pilares"  class="footer__nav-link">Pilares</a></li>
+          <li><a href="#registro" class="footer__nav-link">Registro</a></li>
+          <li><a href="#venue"    class="footer__nav-link">Lugar</a></li>
+        </ul>
+      </nav>
+
+      <!-- Social column -->
+      <div class="footer__social-col">
+        <h4 class="footer__col-title">Síguenos</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram de COPARMEX Jóvenes Mexicali">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook de COPARMEX Jóvenes Mexicali">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Twitter / X de COPARMEX Jóvenes Mexicali">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+        <p class="footer__handle">@coparmexjovenes</p>
+
+        <h4 class="footer__col-title" style="margin-top:1.5rem">Contacto</h4>
+        <a href="mailto:jovenes@coparmexmexicali.com" class="footer__email">
+          jovenes@coparmexmexicali.com
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">
+          &copy; 2025 COPARMEX Comisión de Empresarios Jóvenes Mexicali. Todos los derechos reservados.
+        </p>
+        <p class="footer__legal">
+          Evento para mayores de edad &middot; Entrada Gratuita &middot; 9 de Mayo &middot; Museo Sol de Niño, Mexicali
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confetti canvas (fixed, pointer-events off) -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Entry point: ES6 modules -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
