@@ -5,7 +5,7 @@
 import { launchConfetti } from './animations.js';
 
 // Google Apps Script web app URL — appends a row to the Google Sheet
-const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbwU4Viu3p4DjMLSnn24oi5PbnBwojp--MlOuSLJemYZNrrLlrZ55pTxAGHAIW3klf7e/exec';
+const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbzXjaY_U1BPlf0yptQJbFsktsfQCzlXddtiZygS_6sm_oMHSitbAIl4NCPEr30taWnePg/exec';
 
 /** Field-level validation rules. Returns an error string or '' if valid. */
 const validators = {
