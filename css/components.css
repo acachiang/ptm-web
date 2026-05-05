@@ -213,6 +213,19 @@
   transform: translateY(-2px);
 }
 
+/* Red — hero CTA */
+.btn--red {
+  background: linear-gradient(135deg, #D42020 0%, #A01010 100%);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 20px rgba(180,20,20,0.40);
+}
+.btn--red:hover {
+  background: linear-gradient(135deg, #E83030 0%, #C01818 100%);
+  box-shadow: 0 6px 28px rgba(180,20,20,0.55);
+  transform: translateY(-2px);
+}
+
 /* Ghost */
 .btn--ghost {
   background: transparent;

@@ -5,7 +5,7 @@
 import { launchConfetti } from './animations.js';
 
 // Google Apps Script web app URL — receives POST and appends a row to the sheet
-const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbz2JEepRmuPZDobQ08ku7NvuzB0gQCA-SSvQcSacisAKQpV3MJce-My6p0CPBX-k4kQ/exec';
+const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbxp0LAjUannBHCBBc62vW6_6cLTIDgjmfw4jRB62Iw9cIj2zZTZkSOUX6G4vxzruljI/exec';
 
 // Legacy REST endpoint (not used while Sheets integration is active)
 const API_ENDPOINT = '/api/register'; // TODO: replace if a REST backend is added later
